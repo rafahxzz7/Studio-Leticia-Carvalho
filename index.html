@@ -14,7 +14,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <script type="application/ld+json">
 {
@@ -34,28 +34,28 @@
     --rose-deep:#A61E52;
     --wine:#3A0B21;
     --wine-2:#521231;
-    --muted:#7A4A5C;
+    --muted:#5C2A40;
     --white:#FFFFFF;
     --zap:#25D366;
 
-    --serif:"Bodoni Moda", "Didot", Georgia, serif;
-    --sans:"Jost", system-ui, sans-serif;
+    --serif:"Fraunces", Georgia, serif;
+    --sans:"Plus Jakarta Sans", system-ui, sans-serif;
     --wrap:1200px;
     --pad:clamp(20px, 5vw, 56px);
   }
   *,*::before,*::after{box-sizing:border-box}
   html{scroll-behavior:smooth; overflow-x:clip}
-  body{margin:0; background:var(--blush); color:var(--wine); font-family:var(--sans); font-size:1.0625rem; line-height:1.65; overflow-x:clip; -webkit-font-smoothing:antialiased}
+  body{margin:0; background:var(--blush); color:var(--wine); font-family:var(--sans); font-weight:500; font-size:1.0625rem; line-height:1.65; overflow-x:clip; -webkit-font-smoothing:antialiased}
   img{max-width:100%; display:block}
   a{color:inherit}
   :focus-visible{outline:3px solid var(--rose); outline-offset:3px; border-radius:4px}
   .wrap{max-width:var(--wrap); margin:0 auto; padding:0 var(--pad); position:relative}
   [hidden]{display:none !important}
 
-  h1,h2{font-family:var(--serif); font-weight:600; margin:0; letter-spacing:-.015em; font-optical-sizing:auto}
+  h1,h2{font-family:var(--serif); font-weight:750; font-variation-settings:"SOFT" 50; margin:0; letter-spacing:-.015em; font-optical-sizing:auto}
   h1{font-size:clamp(3rem, 6.6vw, 6.2rem); line-height:.96}
   h2{font-size:clamp(2.5rem, 5.2vw, 4.6rem); line-height:1}
-  h3{font-family:var(--serif); font-weight:600; font-size:clamp(1.6rem,2.6vw,2.2rem); line-height:1.1; margin:0}
+  h3{font-family:var(--serif); font-weight:700; font-size:clamp(1.6rem,2.6vw,2.2rem); line-height:1.1; margin:0}
   p{margin:0 0 1em; max-width:58ch}
   .lead{font-size:clamp(1.125rem,1.7vw,1.3rem); line-height:1.55}
   .muted{color:var(--muted)}
@@ -65,7 +65,7 @@
   @media (max-width:860px){ .sec-head{grid-template-columns:1fr} }
 
   /* ---------- botões ---------- */
-  .btn{display:inline-flex; align-items:center; justify-content:center; gap:.6em; text-decoration:none; font:600 1.0625rem var(--sans);
+  .btn{display:inline-flex; align-items:center; justify-content:center; gap:.6em; text-decoration:none; font:700 1.0625rem var(--sans);
     padding:1em 1.6em; border-radius:999px; border:2px solid var(--rose); background:var(--rose); color:var(--white); cursor:pointer;
     position:relative; overflow:hidden; isolation:isolate; transition:background .25s, border-color .25s, color .25s, transform .2s}
   .btn::after{content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);
@@ -86,7 +86,7 @@
   .top{position:sticky; top:0; z-index:40; background:color-mix(in srgb, var(--blush) 86%, transparent); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); border-bottom:1px solid var(--petal)}
   .top .wrap{display:flex; align-items:center; justify-content:space-between; height:72px; gap:16px}
   .logo{text-decoration:none; line-height:1}
-  .logo b{display:block; font:600 1.45rem var(--serif); letter-spacing:-.01em}
+  .logo b{display:block; font:750 1.45rem var(--serif); letter-spacing:-.01em}
   .logo small{display:block; font-size:.78rem; color:var(--muted); margin-top:3px; letter-spacing:.02em}
   .nav{display:flex; align-items:center; gap:30px}
   .nav a:not(.btn){text-decoration:none; font-weight:500; position:relative}
@@ -105,19 +105,18 @@
   .insta:hover{color:var(--rose)}
   @media (max-width:900px){ .hero-grid{grid-template-columns:1fr} }
 
-  /* ring light com o olho */
-  .stage{position:relative; width:min(100%, 560px); margin-inline:auto}
-  .ring{position:relative; aspect-ratio:1; border-radius:50%; display:grid; place-items:center;
-    background:radial-gradient(circle at 50% 45%, #fff 0 52%, var(--blush) 72%);
-    border:clamp(12px,2.2vw,20px) solid #fff;
-    box-shadow:0 0 0 1px var(--petal), 0 0 50px 8px rgba(214,51,108,.28), 0 0 120px 20px rgba(255,255,255,.9), inset 0 0 40px rgba(214,51,108,.15);
-    animation:glow 4s ease-in-out infinite}
-  @keyframes glow{50%{box-shadow:0 0 0 1px var(--petal), 0 0 70px 14px rgba(214,51,108,.42), 0 0 140px 30px rgba(255,255,255,1), inset 0 0 40px rgba(214,51,108,.2)}}
-  .ring svg{width:92%; height:auto; overflow:visible}
-  .arch{position:absolute; right:-4%; bottom:-6%; width:38%; aspect-ratio:3/4; border-radius:999px 999px 18px 18px; overflow:hidden;
-    border:6px solid #fff; box-shadow:0 20px 44px rgba(58,11,33,.25); transform:rotate(5deg); background:var(--petal);
-    animation:floaty 6s ease-in-out infinite}
+  /* fotos do topo com luz de ring light atrás */
+  .stage{position:relative; width:min(100%, 540px); aspect-ratio:1/1.08; margin-inline:auto}
+  .halo{position:absolute; inset:6% 4% 10% 4%; border-radius:50%; border:clamp(12px,2vw,18px) solid #fff;
+    box-shadow:0 0 0 1px var(--petal), 0 0 50px 8px rgba(214,51,108,.28), 0 0 120px 20px rgba(255,255,255,.9), inset 0 0 50px rgba(214,51,108,.18);
+    background:radial-gradient(circle, #fff 0 40%, var(--blush) 75%); animation:glow 4s ease-in-out infinite}
+  @keyframes glow{50%{box-shadow:0 0 0 1px var(--petal), 0 0 70px 14px rgba(214,51,108,.42), 0 0 140px 30px rgba(255,255,255,1), inset 0 0 50px rgba(214,51,108,.25)}}
+  .arch{position:absolute; border-radius:999px 999px 20px 20px; overflow:hidden; border:7px solid #fff; background:var(--petal);
+    box-shadow:0 24px 50px rgba(58,11,33,.25); animation:floaty 6s ease-in-out infinite}
   .arch img{width:100%; height:100%; object-fit:cover}
+  .arch--big{left:14%; top:2%; width:56%; aspect-ratio:3/4.2; transform:rotate(-3deg)}
+  .arch--small{right:2%; bottom:2%; width:38%; aspect-ratio:3/4; transform:rotate(6deg); animation-delay:-3s; animation-duration:7s}
+  .arch .ph{width:100%; height:100%; display:grid; place-items:center; color:var(--rose-deep); font-weight:700; text-align:center; padding:16px}
   @keyframes floaty{50%{translate:0 -12px}}
   .spark{position:absolute; color:var(--rose); font-size:var(--s,20px); line-height:1; animation:twinkle var(--t,3s) ease-in-out infinite var(--d,0s); pointer-events:none}
   @keyframes twinkle{0%,100%{opacity:.2; transform:scale(.6) rotate(0)} 50%{opacity:1; transform:scale(1.1) rotate(45deg)}}
@@ -125,7 +124,7 @@
   /* ---------- faixa ---------- */
   .band{background:var(--rose); color:#fff; overflow:hidden; transform:rotate(-1.6deg); margin:-24px -4vw 0; position:relative; z-index:5; box-shadow:0 14px 30px rgba(166,30,82,.25)}
   .band-track{display:flex; width:max-content; animation:marquee 30s linear infinite}
-  .band span{display:inline-flex; align-items:center; gap:26px; padding:16px 13px; font:italic 600 clamp(1.5rem,3vw,2.4rem) var(--serif); white-space:nowrap}
+  .band span{display:inline-flex; align-items:center; gap:26px; padding:16px 13px; font:italic 700 clamp(1.5rem,3vw,2.4rem) var(--serif); white-space:nowrap}
   .band span::after{content:"✦"; font-style:normal; font-size:.6em; color:var(--wine)}
   @keyframes marquee{to{transform:translateX(-50%)}}
 
@@ -150,20 +149,17 @@
   .effect::before{content:""; position:absolute; z-index:-1; width:80vw; height:80vw; max-width:1000px; max-height:1000px; right:-20%; top:-10%;
     background:radial-gradient(closest-side, rgba(214,51,108,.35), transparent)}
   .effect h2{color:#fff}
-  .effect-grid{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:48px 72px; align-items:center}
-  .chips{display:flex; flex-wrap:wrap; gap:10px; margin:32px 0 24px}
-  .chip{font:600 1rem var(--sans); padding:.8em 1.3em; border-radius:999px; cursor:pointer; border:1.5px solid rgba(244,211,218,.45); background:transparent; color:var(--blush);
-    transition:background .25s, color .25s, border-color .25s, transform .2s}
-  .chip:hover{border-color:#fff; transform:translateY(-2px)}
-  .chip[aria-pressed="true"]{background:var(--rose); border-color:var(--rose); color:#fff}
-  .effect-desc{min-height:5.2em; font-size:1.15rem; color:#F6DDE4}
-  .effect-desc strong{display:block; font:italic 600 1.9rem/1.1 var(--serif); color:#fff; margin-bottom:8px}
-  .effect .ring{border-color:#fff; box-shadow:0 0 60px 14px rgba(255,255,255,.35), 0 0 140px 40px rgba(214,51,108,.45), inset 0 0 40px rgba(214,51,108,.2); animation:none}
-  .effect .stage{width:min(100%, 520px)}
-  .tap-hint{display:inline-flex; gap:8px; align-items:center; color:var(--petal); font-weight:500; margin:0}
-  .tap-hint i{font-style:normal; display:inline-block; animation:nudge 1.4s ease-in-out infinite}
-  @keyframes nudge{50%{transform:translateY(-5px)}}
-  @media (max-width:900px){ .effect-grid{grid-template-columns:1fr} }
+  .effect .sec-head p{color:#F6DDE4}
+  .fx{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px}
+  .fx a{display:flex; flex-direction:column; gap:14px; padding:36px 30px 30px; border-radius:28px; text-decoration:none; color:#fff;
+    border:1.5px solid rgba(244,211,218,.3); background:rgba(255,255,255,.04); transition:background .3s, transform .3s, border-color .3s}
+  .fx a:hover, .fx a:focus-visible{background:var(--rose); border-color:var(--rose); transform:translateY(-8px)}
+  .fx h3{font-style:italic; font-size:clamp(1.9rem,3vw,2.5rem)}
+  .fx p{margin:0; color:#F6DDE4; flex:1}
+  .fx a:hover p{color:#fff}
+  .fx .more{display:inline-flex; align-items:center; gap:10px; font-weight:700}
+  .fx .more svg{width:22px; height:22px}
+  @media (max-width:900px){ .fx{grid-template-columns:1fr} }
 
   /* ---------- galeria ---------- */
   .gallery{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(12px,2vw,24px)}
@@ -172,7 +168,7 @@
   .gallery button:focus-visible{outline:3px solid var(--rose); outline-offset:4px}
   .gallery img{width:100%; height:100%; object-fit:cover; transition:transform .8s cubic-bezier(.2,.8,.2,1)}
   .gallery button:hover img{transform:scale(1.07)}
-  .gallery figcaption{margin-top:14px; font:italic 600 1.2rem var(--serif); text-align:center}
+  .gallery figcaption{margin-top:14px; font:italic 700 1.2rem var(--serif); text-align:center}
   .gallery .rv{clip-path:inset(100% 0 0 0 round 999px 999px 18px 18px); transition:clip-path 1s cubic-bezier(.7,0,.2,1) var(--d,0s)}
   .gallery .rv.in{clip-path:inset(0 0 0 0 round 999px 999px 18px 18px)}
   .gallery .ph{width:100%; height:100%; display:grid; place-items:center; text-align:center; padding:20px; color:var(--rose-deep); font-weight:600; border:1.5px dashed var(--rose); border-radius:inherit}
@@ -182,14 +178,14 @@
   dialog{border:0; padding:0; background:transparent; max-width:min(92vw,820px)}
   dialog::backdrop{background:rgba(58,11,33,.9); backdrop-filter:blur(4px)}
   dialog img{max-height:84vh; width:auto; margin:0 auto; border-radius:18px}
-  dialog p{color:#fff; text-align:center; margin:14px auto 0; font:italic 600 1.3rem var(--serif)}
+  dialog p{color:#fff; text-align:center; margin:14px auto 0; font:italic 700 1.3rem var(--serif)}
   dialog .close{position:fixed; top:16px; right:16px; width:46px; height:46px; border-radius:50%; border:0; background:#fff; color:var(--wine); font-size:1.6rem; cursor:pointer}
 
   /* ---------- depoimentos ---------- */
   .quotes{background:var(--petal)}
   .q-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:28px}
   .q-grid blockquote{margin:0; padding:36px 32px; background:#fff; border-radius:28px 28px 28px 6px}
-  .q-grid blockquote p{font:italic 500 1.3rem/1.45 var(--serif); margin:0 0 18px}
+  .q-grid blockquote p{font:italic 600 1.3rem/1.45 var(--serif); margin:0 0 18px}
   .q-grid cite{font-style:normal; font-weight:600; color:var(--rose-deep)}
 
   /* ---------- cuidados ---------- */
@@ -305,8 +301,9 @@
         <span class="spark" style="left:2%;top:8%;--s:26px">✦</span>
         <span class="spark" style="right:4%;top:2%;--s:18px;--d:1s;--t:2.6s">✦</span>
         <span class="spark" style="left:-2%;bottom:20%;--s:14px;--d:1.8s;--t:3.4s">✦</span>
-        <div class="ring"><svg id="eye-hero" viewBox="60 -10 480 400"></svg></div>
-        <div class="arch" id="hero-photo"></div>
+        <div class="halo"></div>
+        <div class="arch arch--big" id="hero-photo"></div>
+        <div class="arch arch--small" id="hero-photo-2"></div>
       </div>
     </div>
   </section>
@@ -332,19 +329,12 @@
 
   <!-- ESCOLHA O EFEITO -->
   <section id="efeitos" class="effect" aria-labelledby="t-eff">
-    <div class="wrap effect-grid">
-      <div>
+    <div class="wrap">
+      <div class="sec-head">
         <h2 id="t-eff" class="rv-t">Qual efeito combina com você?</h2>
-        <div class="chips" role="group" aria-label="Efeitos de extensão de cílios" id="chips"></div>
-        <p class="effect-desc" id="effect-desc" aria-live="polite"></p>
-        <a class="btn" id="effect-cta" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-zap"/></svg>Quero esse efeito</a>
+        <p>Toque no efeito que você quer e a mensagem já vai pronta para a Letícia no WhatsApp.</p>
       </div>
-      <div>
-        <div class="stage">
-          <div class="ring"><svg id="eye-pick" viewBox="60 50 480 360" role="img" aria-label="Ilustração do efeito escolhido"></svg></div>
-        </div>
-        <p class="tap-hint" style="justify-content:center; display:flex; margin-top:28px"><i>✦</i>Toque nos efeitos e veja os cílios mudarem</p>
-      </div>
+      <div class="fx" id="fx"></div>
     </div>
   </section>
 
@@ -455,7 +445,7 @@ const SERVICOS = [
   { nome: "Produtos de cuidado",    desc: "Séruns, máscaras e kits para manter cílios e sobrancelhas bonitos em casa.",             preco: "R$ 50 a R$ 120" },
 ];
 
-/* Foto do topo e da galeria.
+/* Foto do topo (a grande) e da galeria. A primeira foto da galeria também aparece pequena no topo.
    ATENÇÃO: os links do Instagram abaixo expiram. Baixe as fotos, salve na mesma
    pasta deste arquivo e troque o link pelo nome do arquivo, ex: "foto1.jpg". */
 const FOTO_TOPO = "https://scontent-phl2-1.cdninstagram.com/v/t51.82787-15/869657615_18094988927675512_8585035641657309104_n.jpg?stp=dst-jpg_e15_p480x480_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAxNzE0OTYwNzUyNTI5NTM5MTE4MDk0OTg4OTIxNjc1NTEy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=OqnKVzFRFMIQ7kNvwGXtETD&_nc_oc=AdrJJ963zHcWyvLBaaE5yF2Vb31jdKxyttDzFV_YlVEaaqpmhzzrcVpCc2SmaH3JYRQ&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-phl2-1.cdninstagram.com&_nc_gid=6ftr4tckiHO-06aUkECW8g&_nc_ss=7339b&_nc_ct=RQosPBUIFQ4lBAAAAA&oh=00_AQVCwamHkEsGo_MezxwMX3tpxYtHlLopVwEVFCRZiXIQew&oe=6B1559E0";
@@ -485,9 +475,13 @@ document.getElementById("svc").innerHTML = SERVICOS.map(s => `
   </a></li>`).join("");
 
 /* ---------- foto do topo ---------- */
-const hp = document.getElementById("hero-photo");
-if (FOTO_TOPO) { const im = new Image(); im.alt = ""; im.onload = () => hp.appendChild(im); im.onerror = () => hp.remove(); im.src = FOTO_TOPO; }
-else hp.remove();
+function fotoEm(box, src) {
+  if (!src) { box.innerHTML = '<div class="ph">Foto</div>'; return; }
+  const im = new Image(); im.alt = ""; im.onload = () => box.appendChild(im);
+  im.onerror = () => box.innerHTML = '<div class="ph">Foto</div>'; im.src = src;
+}
+fotoEm(document.getElementById("hero-photo"), FOTO_TOPO);
+fotoEm(document.getElementById("hero-photo-2"), (GALERIA[0] || {}).src);
 
 /* ---------- galeria ---------- */
 const gal = document.getElementById("gallery"), lb = document.getElementById("lightbox");
@@ -512,115 +506,16 @@ if (DEPOIMENTOS.length) {
   document.getElementById("quotes").innerHTML = DEPOIMENTOS.map(d => `<blockquote><p>“${d.texto}”</p><cite>${d.nome}</cite></blockquote>`).join("");
 }
 
-/* =================== OLHO ANIMADO =================== */
-function makeEye(svg, opt = {}) {
-  const NS = "http://www.w3.org/2000/svg", el = (t, a) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); return e; };
-  const A = [110, 262], C = [300, 128], B = [495, 248], Lc = [300, 352];
-  const P = (t, p0, p1, p2) => [(1-t)*(1-t)*p0[0] + 2*(1-t)*t*p1[0] + t*t*p2[0], (1-t)*(1-t)*p0[1] + 2*(1-t)*t*p1[1] + t*t*p2[1]];
-  const id = "c" + Math.random().toString(36).slice(2, 7);
-  const ink = opt.ink || "#3A0B21";
-
-  const defs = el("defs", {}); const cp = el("clipPath", { id }); cp.appendChild(el("path", { d: `M${A} Q${C} ${B} Q${Lc} ${A}Z` })); defs.appendChild(cp); svg.appendChild(defs);
-  svg.appendChild(el("path", { d: `M${A} Q${C} ${B} Q${Lc} ${A}Z`, fill: "#fff" }));
-
-  const irisWrap = el("g", { "clip-path": `url(#${id})` }); const iris = el("g", {});
-  iris.appendChild(el("circle", { cx: 300, cy: 252, r: 62, fill: "#7B3B2E" }));
-  iris.appendChild(el("circle", { cx: 300, cy: 252, r: 62, fill: "none", stroke: ink, "stroke-width": 4 }));
-  for (let k = 0; k < 18; k++) { const a = k / 18 * Math.PI * 2; iris.appendChild(el("line", { x1: 300 + Math.cos(a) * 30, y1: 252 + Math.sin(a) * 30, x2: 300 + Math.cos(a) * 56, y2: 252 + Math.sin(a) * 56, stroke: "#A55A43", "stroke-width": 2, opacity: .6 })); }
-  iris.appendChild(el("circle", { cx: 300, cy: 252, r: 26, fill: ink }));
-  iris.appendChild(el("circle", { cx: 318, cy: 234, r: 10, fill: "#fff" }));
-  iris.appendChild(el("circle", { cx: 284, cy: 268, r: 4, fill: "#fff", opacity: .8 }));
-  irisWrap.appendChild(iris); svg.appendChild(irisWrap);
-  svg.appendChild(el("path", { d: `M${A} Q${Lc} ${B}`, fill: "none", stroke: ink, "stroke-width": 2.5, opacity: .45, "stroke-linecap": "round" }));
-
-  /* sobrancelha fio a fio */
-  if (opt.brow) {
-    const g = el("g", { stroke: ink, "stroke-linecap": "round", fill: "none" }); const E0 = [150, 122], Ec = [330, 30], E1 = [528, 104];
-    const hairs = [];
-    for (let k = 0; k < 120; k++) {
-      const u = Math.pow(Math.random(), 0.85), [x, y] = P(u, E0, Ec, E1);
-      const tx = 2*(1-u)*(Ec[0]-E0[0]) + 2*u*(E1[0]-Ec[0]), ty = 2*(1-u)*(Ec[1]-E0[1]) + 2*u*(E1[1]-Ec[1]);
-      const tl = Math.hypot(tx, ty), nx = ty / tl, ny = -tx / tl;
-      const th = 30 * Math.pow(1 - u, .55) + 5, v = Math.random() * th;
-      const bx = x + nx * v, by = y + ny * v;
-      const ang = u < .22 ? -Math.PI / 2 + (Math.random() - .5) * .3 : Math.atan2(ty, tx) - (0.55 - u * .35) + (Math.random() - .5) * .2;
-      const len = 14 + Math.random() * 12;
-      const p = el("path", { d: `M${bx.toFixed(1)} ${by.toFixed(1)} q ${(Math.cos(ang) * len * .5).toFixed(1)} ${(Math.sin(ang) * len * .5 - 2).toFixed(1)} ${(Math.cos(ang) * len).toFixed(1)} ${(Math.sin(ang) * len).toFixed(1)}`,
-        "stroke-width": (1.4 + Math.random() * 1.2).toFixed(1), opacity: (.55 + Math.random() * .4).toFixed(2), pathLength: 1, "stroke-dasharray": 1, "stroke-dashoffset": calmo ? 0 : 1 });
-      p.style.transition = `stroke-dashoffset .5s ease ${(.3 + u * 1.4).toFixed(2)}s`;
-      hairs.push(p); g.appendChild(p);
-    }
-    svg.appendChild(g);
-    requestAnimationFrame(() => requestAnimationFrame(() => hairs.forEach(h => h.setAttribute("stroke-dashoffset", 0))));
-  }
-
-  /* cílios */
-  const N = 34, lashes = [];
-  const lashG = el("g", { stroke: ink, "stroke-linecap": "round", fill: "none" });
-  for (let i = 0; i < N; i++) {
-    const t = .05 + .93 * i / (N - 1), [x, y] = P(t, A, C, B);
-    const tx = 2*(1-t)*(C[0]-A[0]) + 2*t*(B[0]-C[0]), ty = 2*(1-t)*(C[1]-A[1]) + 2*t*(B[1]-C[1]);
-    const base = Math.atan2(-tx, ty) * 180 / Math.PI + 90; // normal para cima
-    const g = el("g", { transform: `translate(${x.toFixed(1)} ${y.toFixed(1)})` });
-    const d = t < .28 ? "M0 0 C 0 -45 -8 -78 -30 -98" : "M0 0 C 0 -45 10 -78 34 -98";
-    const parts = [0, -10, 10].map(off => { const p = el("path", { d, "stroke-width": off ? 1.6 : 2.6, "vector-effect": "non-scaling-stroke", transform: "scale(0)" }); g.appendChild(p); return { p, off, s: 0, target: 0, rot: 0, trot: 0, start: 0 }; });
-    lashG.appendChild(g); lashes.push({ t, base, parts });
-  }
-  svg.appendChild(lashG);
-  svg.appendChild(el("path", { d: `M${A} Q${C} ${B}`, fill: "none", stroke: ink, "stroke-width": 6, "stroke-linecap": "round" }));
-
-  const ESTILOS = {
-    fio:   t => ({ L: 46 + 26 * Math.sin(Math.PI * (.1 + .8 * t)), fan: 0,                          tilt: (t - .5) * 36 }),
-    russo: t => ({ L: 56 + 30 * Math.sin(Math.PI * (.05 + .9 * t)), fan: .9,                        tilt: (t - .5) * 36 }),
-    fox:   t => ({ L: 30 + 82 * Math.pow(t, 1.7),                    fan: t > .55 ? .6 : 0,           tilt: (t - .5) * 36 + t * 22 }),
-  };
-  function setStyle(name, stagger = 12) {
-    const f = ESTILOS[name], now = performance.now();
-    lashes.forEach((l, i) => { const { L, fan, tilt } = f(l.t);
-      l.parts.forEach(pt => { pt.target = (pt.off ? L * fan : L) / 100; pt.trot = l.base + tilt + pt.off * (pt.off ? 1 : 0); pt.start = now + i * stagger; });
-    });
-  }
-  let gx = 0, gy = 0, tgx = 0, tgy = 0;
-  function look(nx, ny) { tgx = Math.max(-1, Math.min(1, nx)) * 30; tgy = Math.max(-1, Math.min(1, ny)) * 14; }
-  (function loop(now) {
-    lashes.forEach(l => l.parts.forEach(pt => {
-      if (now < pt.start) return;
-      pt.s += (pt.target - pt.s) * (calmo ? 1 : .14); pt.rot += (pt.trot - pt.rot) * (calmo ? 1 : .14);
-      pt.p.setAttribute("transform", `rotate(${pt.rot.toFixed(2)}) scale(${Math.max(pt.s, 0).toFixed(3)})`);
-    }));
-    gx += (tgx - gx) * .1; gy += (tgy - gy) * .1;
-    iris.setAttribute("transform", `translate(${gx.toFixed(2)} ${gy.toFixed(2)})`);
-    requestAnimationFrame(loop);
-  })(performance.now());
-  lashes.forEach(l => l.parts.forEach(pt => { pt.rot = l.base; }));
-  return { setStyle, look, svg };
-}
-
-/* olho do topo: cílios aplicados um a um e olhar que segue o dedo/mouse */
-const heroEye = makeEye(document.getElementById("eye-hero"), { brow: true });
-setTimeout(() => heroEye.setStyle("russo", calmo ? 0 : 55), 300);
-let lastMove = 0;
-function follow(x, y, eye) { const r = eye.svg.getBoundingClientRect(); eye.look((x - (r.left + r.width / 2)) / (r.width * .6), (y - (r.top + r.height / 2)) / (r.height * .6)); }
-addEventListener("pointermove", e => { lastMove = Date.now(); follow(e.clientX, e.clientY, heroEye); follow(e.clientX, e.clientY, pickEye); }, { passive: true });
-addEventListener("pointerdown", e => { lastMove = Date.now(); follow(e.clientX, e.clientY, heroEye); follow(e.clientX, e.clientY, pickEye); }, { passive: true });
-setInterval(() => { if (Date.now() - lastMove > 2500 && !calmo) { const a = Math.random() * Math.PI * 2, r = Math.random(); heroEye.look(Math.cos(a) * r, Math.sin(a) * r * .8); pickEye.look(Math.cos(a) * r, Math.sin(a) * r * .8); } }, 2200);
-
-/* escolha o efeito */
+/* ---------- efeitos ---------- */
 const EFEITOS = [
-  { id: "fio",   nome: "Fio a fio",    texto: "Uma extensão em cada fio natural. Resultado leve, efeito rímel, perfeito para o dia a dia." },
-  { id: "russo", nome: "Volume russo", texto: "Leques de fios ultrafinos em cada cílio natural. Mais densidade e um olhar marcante." },
-  { id: "fox",   nome: "Fox eyes",     texto: "Fios mais longos no canto externo, que alongam e levantam o olhar com efeito delineado." },
+  { nome: "Fio a fio",    texto: "Uma extensão em cada fio natural. Resultado leve, efeito rímel, perfeito para o dia a dia." },
+  { nome: "Volume russo", texto: "Leques de fios ultrafinos em cada cílio natural. Mais densidade e um olhar marcante." },
+  { nome: "Fox eyes",     texto: "Fios mais longos no canto externo, que alongam e levantam o olhar com efeito delineado." },
 ];
-const pickEye = makeEye(document.getElementById("eye-pick"), { brow: false });
-const chips = document.getElementById("chips"), desc = document.getElementById("effect-desc"), cta = document.getElementById("effect-cta");
-function escolher(ef) {
-  chips.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", c.dataset.id === ef.id));
-  desc.innerHTML = `<strong>${ef.nome}</strong>${ef.texto}`;
-  cta.href = zapLink(`Olá, Letícia! Vim pelo site e quero fazer extensão de cílios com efeito ${ef.nome}.`);
-  pickEye.setStyle(ef.id, calmo ? 0 : 14);
-}
-EFEITOS.forEach(ef => { const b = document.createElement("button"); b.type = "button"; b.className = "chip"; b.dataset.id = ef.id; b.textContent = ef.nome; b.onclick = () => escolher(ef); chips.appendChild(b); });
-escolher(EFEITOS[0]);
+document.getElementById("fx").innerHTML = EFEITOS.map(e => `
+  <a href="${zapLink("Olá, Letícia! Vim pelo site e quero fazer extensão de cílios com efeito " + e.nome + ".")}" target="_blank" rel="noopener">
+    <h3>${e.nome}</h3><p>${e.texto}</p><span class="more">${zapSvg}Quero esse efeito</span>
+  </a>`).join("");
 
 /* ---------- aparecer ao rolar ---------- */
 const alvos = document.querySelectorAll(".rv-t, .gallery .rv");
